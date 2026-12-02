@@ -1,2 +1,4 @@
-# Ignore generated SQLite database files
+backend/.env
 backend/src/database/data/
+backend/uploads/
+**/node_modules/
