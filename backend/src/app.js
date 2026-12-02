@@ -8,6 +8,7 @@ import profileRoutes from "./routes/profileRoutes.js";
 import authRoutes from "./routes/authRoutes.js";
 import { requireLogin } from "./middleware/requireLogin.js";
 import documentRoutes from "./routes/documentRoutes.js";
+import resourceRoutes from "./routes/resourceRoutes.js";
 
 // Create the Express application.
 const app = express();
@@ -54,6 +55,9 @@ app.use("/api/applications", requireLogin, applicationRoutes);
 app.use("/api/profile", requireLogin, profileRoutes);
 
 app.use("/api/documents", requireLogin, documentRoutes);
+
+// Search resources, save favorites, and ask course-provided AI for guidance.
+app.use("/api/resources", requireLogin, resourceRoutes);
 
 // Handle registration, login, and logout.
 app.use("/api/auth", authRoutes);
