@@ -1,0 +1,42 @@
+/* StudentAtlas's existing colors. Nothing else in the app is restyled. */
+.sr-page{color:#29382e;max-width:1250px;margin:0 auto}
+.sr-page h1{font-size:29px;margin:0 0 5px}.sr-page h2{font-size:21px;margin:0 0 7px}.sr-page h3{font-size:16px;margin:7px 0}
+.sr-page p{line-height:1.5}.sr-topline{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:18px}.sr-topline p,.sr-section-head p{color:#59655b;font-size:13px;margin:0}
+.sr-pink{background:#f5cdd8;color:#29382e;border:1px solid #e6b6c6;border-radius:8px;font-weight:bold;padding:10px 14px}
+.sr-green{background:#456348;color:white;border:0;border-radius:8px;padding:12px 18px;font-weight:bold}
+.sr-page button:disabled{opacity:.55;cursor:not-allowed}
+.sr-hero{background:#f5cdd8;border-radius:11px;padding:22px;display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:16px}.sr-hero h2{margin-bottom:7px}.sr-hero p{margin:0;font-size:13px}
+.sr-status{background:white;color:#456348;border-radius:14px;padding:8px 12px;font-size:12px;font-weight:bold;white-space:nowrap}
+.sr-panel{background:white;border:1px solid #dce2d8;border-radius:11px;padding:22px;margin:16px 0}.sr-panel>p{font-size:13px;color:#59655b;margin:0 0 12px}
+.sr-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:15px 0}.sr-form-grid label{display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:bold}
+.sr-page input,.sr-page select{width:100%;background:white;border:1px solid #cdd9cb;border-radius:7px;padding:11px;color:#29382e;min-width:0}
+.sr-info{font-size:12px!important;color:#785128!important;margin:11px 0 0!important}.sr-error,.sr-success{padding:12px 15px;border-radius:7px;font-size:13px}.sr-error{background:#fee2e2;color:#991b1b}.sr-success{background:#dcfce7;color:#166534}
+.sr-section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:26px 0 12px}.sr-section-head small{color:#456348;background:#dce8d7;border-radius:14px;padding:7px 11px}
+.sr-match-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.sr-match,.sr-site{background:white;border:1px solid #dce2d8;border-radius:11px;padding:18px}.sr-match{border-top:4px solid #96b88b}.sr-step{font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:#456348;font-weight:bold}.sr-match p,.sr-site p{color:#59655b;font-size:13px;margin:8px 0}.sr-match a,.sr-site a{display:inline-block;color:white;background:#456348;padding:9px 12px;border-radius:7px;text-decoration:none;font-size:12px;font-weight:bold;margin-top:7px}
+.sr-empty{border:1px dashed #b5c9aa;background:#f3f7f0;border-radius:10px;padding:23px;font-size:13px;color:#59655b}
+.sr-question-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.sr-question{border:1px solid #b5c9aa;background:#edf2e9;color:#29382e;padding:13px 10px;border-radius:8px;font-weight:bold;font-size:12px;text-align:left}
+.sr-answer{margin-top:13px;border-radius:8px;background:#edf2e9;padding:14px}.sr-answer p{white-space:pre-wrap;font-size:13px;margin:8px 0 0}
+.sr-directory-filter{display:flex;align-items:center;gap:12px;background:white;border-radius:9px;padding:14px;border:1px solid #dce2d8;margin-bottom:12px}.sr-directory-filter label{font-size:12px;font-weight:bold;white-space:nowrap}.sr-directory-filter input{flex:1}.sr-directory-filter button{white-space:nowrap}
+.sr-sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.sr-site{display:flex;flex-direction:column;justify-content:space-between}.sr-site-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+@media(max-width:920px){.sr-match-grid,.sr-question-row{grid-template-columns:1fr}.sr-sites{grid-template-columns:1fr}}
+@media(max-width:640px){.sr-form-grid{grid-template-columns:1fr}.sr-hero,.sr-topline,.sr-directory-filter{align-items:stretch;flex-direction:column}.sr-directory-filter label{white-space:normal}}
+
+.sr-next-steps{margin-top:8px}.sr-next-steps summary{cursor:pointer;font-size:12px;font-weight:bold;color:#456348}.sr-next-steps[open]{padding-top:3px}
+
+/* Endgame: focused question input and a choice of job-search destinations. */
+.sr-page textarea{width:100%;min-height:96px;resize:vertical;border:1px solid #cdd9cb;border-radius:7px;padding:12px;color:#29382e;background:white;font:inherit;box-sizing:border-box}
+.sr-question-label{display:block;font-size:13px;font-weight:bold;margin:15px 0 8px}
+.sr-question-footer{display:flex;gap:14px;justify-content:flex-end;align-items:center;margin-top:10px}
+.sr-question-footer span{font-size:12px;color:#59655b}
+.sr-saved-search{font-size:13px;color:#59655b;margin:4px 0 13px}
+.sr-match-actions{border-top:1px solid #dce2d8;margin-top:15px;padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.sr-match-actions label{font-size:12px;font-weight:bold;color:#456348}
+.sr-match-actions select{width:100%}
+.sr-match-actions a{display:inline-block;text-align:center;margin-top:2px}
+.sr-match-actions small{font-size:11px;line-height:1.4;color:#59655b}
+@media(max-width:640px){.sr-question-footer{align-items:stretch;flex-direction:column}.sr-question-footer button{width:100%}}
+
+/* Career bookmarks. */
+.sr-save-bar { margin-top: 12px; }
+.sr-save-bar .sr-pink { cursor: pointer; }
+.sr-hub-link { background:#dce8d7; color:#29382e; border:1px solid #b5c9aa; border-radius:8px; padding:10px 14px; margin-top:12px; font-weight:600; cursor:pointer; }

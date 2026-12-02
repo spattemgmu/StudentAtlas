@@ -5,6 +5,8 @@ import AddApplication from "./components/AddApplication";
 import FilterApplicationsFollowUp from "./components/FilterApplicationsFollowUp";
 import MyProfile from "./components/MyProfile";
 import Auth from "./components/Auth";
+import SearchResources from "./components/SearchResources";
+import CareerHub from "./components/CareerHub";
 import logo from "./assets/logo.png";
 import "./App.css";
 
@@ -547,14 +549,7 @@ function App() {
             </>
           )}
 
-          {page === "Search Resources" && (
-            <section className="placeholder-panel">
-              <h1>Search Resources</h1>
-              <p>
-                AI-assisted job search is planned for a future update.
-              </p>
-            </section>
-          )}
+          {page === "Search Resources" && <SearchResources onOpenCareerHub={() => openPage("Career Hub")} />}
 
           {page === "Documents" && (
             <section className="placeholder-panel">
@@ -610,14 +605,7 @@ function App() {
             </section>
           )}
 
-          {page === "Career Hub" && (
-            <section className="placeholder-panel">
-              <h1>Career Hub</h1>
-              <p>
-                Career events and resources are planned.
-              </p>
-            </section>
-          )}
+          {page === "Career Hub" && <CareerHub onExplore={() => openPage("Search Resources")} />}
 
           {page === "My Profile" && <MyProfile />}
         </main>
